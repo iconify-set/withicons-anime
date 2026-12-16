@@ -10,8 +10,17 @@ namespace IconifySet;
  */
 enum WithiconsAnime: string
 {
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:a-arrow-down */
+    case AArrowDown = 'withicons-anime:a-arrow-down';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:a-arrow-up */
+    case AArrowUp = 'withicons-anime:a-arrow-up';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:a-large-small */
     case ALargeSmall = 'withicons-anime:a-large-small';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:abacus */
+    case Abacus = 'withicons-anime:abacus';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:accessibility */
     case Accessibility = 'withicons-anime:accessibility';
@@ -36,6 +45,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:alarm-clock-off */
     case AlarmClockOff = 'withicons-anime:alarm-clock-off';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:alarm-clock-plus */
+    case AlarmClockPlus = 'withicons-anime:alarm-clock-plus';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:alert-circle */
     case AlertCircle = 'withicons-anime:alert-circle';
@@ -73,6 +85,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:angry */
     case Angry = 'withicons-anime:angry';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:ant */
+    case Ant = 'withicons-anime:ant';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:aperture */
     case Aperture = 'withicons-anime:aperture';
 
@@ -94,6 +109,15 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:armchair */
     case Armchair = 'withicons-anime:armchair';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:arrow-big-down */
+    case ArrowBigDown = 'withicons-anime:arrow-big-down';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:arrow-big-left */
+    case ArrowBigLeft = 'withicons-anime:arrow-big-left';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:arrow-big-right */
+    case ArrowBigRight = 'withicons-anime:arrow-big-right';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:arrow-big-up */
     case ArrowBigUp = 'withicons-anime:arrow-big-up';
 
@@ -109,6 +133,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:arrow-down-to-line */
     case ArrowDownToLine = 'withicons-anime:arrow-down-to-line';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:arrow-down-up */
+    case ArrowDownUp = 'withicons-anime:arrow-down-up';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:arrow-left */
     case ArrowLeft = 'withicons-anime:arrow-left';
 
@@ -120,6 +147,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:arrow-right */
     case ArrowRight = 'withicons-anime:arrow-right';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:arrow-right-left */
+    case ArrowRightLeft = 'withicons-anime:arrow-right-left';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:arrow-right-to-line */
     case ArrowRightToLine = 'withicons-anime:arrow-right-to-line';
@@ -274,6 +304,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:avatar-woman-hijab */
     case AvatarWomanHijab = 'withicons-anime:avatar-woman-hijab';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:avocado */
+    case Avocado = 'withicons-anime:avocado';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:award */
     case Award = 'withicons-anime:award';
 
@@ -298,14 +331,26 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:badge-dollar-sign */
     case BadgeDollarSign = 'withicons-anime:badge-dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:badge-help */
+    case BadgeHelp = 'withicons-anime:badge-help';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:badge-info */
     case BadgeInfo = 'withicons-anime:badge-info';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:badge-minus */
+    case BadgeMinus = 'withicons-anime:badge-minus';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:badge-percent */
     case BadgePercent = 'withicons-anime:badge-percent';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:badge-plus */
+    case BadgePlus = 'withicons-anime:badge-plus';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:badge-x */
     case BadgeX = 'withicons-anime:badge-x';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:baggage-claim */
+    case BaggageClaim = 'withicons-anime:baggage-claim';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:baguette */
     case Baguette = 'withicons-anime:baguette';
@@ -327,6 +372,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:banknote */
     case Banknote = 'withicons-anime:banknote';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:banknote-arrow-up */
+    case BanknoteArrowUp = 'withicons-anime:banknote-arrow-up';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:barcode */
     case Barcode = 'withicons-anime:barcode';
@@ -363,6 +411,12 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:bed */
     case Bed = 'withicons-anime:bed';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:bed-double */
+    case BedDouble = 'withicons-anime:bed-double';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:bed-single */
+    case BedSingle = 'withicons-anime:bed-single';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:bee */
     case Bee = 'withicons-anime:bee';
@@ -412,11 +466,17 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:black-cat */
     case BlackCat = 'withicons-anime:black-cat';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:blinds */
+    case Blinds = 'withicons-anime:blinds';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:blocks */
     case Blocks = 'withicons-anime:blocks';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:bluetooth */
     case Bluetooth = 'withicons-anime:bluetooth';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:bluetooth-connected */
+    case BluetoothConnected = 'withicons-anime:bluetooth-connected';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:bluetooth-off */
     case BluetoothOff = 'withicons-anime:bluetooth-off';
@@ -432,6 +492,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:book */
     case Book = 'withicons-anime:book';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:book-heart */
+    case BookHeart = 'withicons-anime:book-heart';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:book-marked */
     case BookMarked = 'withicons-anime:book-marked';
@@ -466,6 +529,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:boxes */
     case Boxes = 'withicons-anime:boxes';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:boxing-glove */
+    case BoxingGlove = 'withicons-anime:boxing-glove';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:braces */
     case Braces = 'withicons-anime:braces';
 
@@ -489,6 +555,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:briefcase-medical */
     case BriefcaseMedical = 'withicons-anime:briefcase-medical';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:bring-to-front */
+    case BringToFront = 'withicons-anime:bring-to-front';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:broom */
     case Broom = 'withicons-anime:broom';
@@ -517,11 +586,17 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:cable */
     case Cable = 'withicons-anime:cable';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:cable-car */
+    case CableCar = 'withicons-anime:cable-car';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:cactus */
     case Cactus = 'withicons-anime:cactus';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:cake */
     case Cake = 'withicons-anime:cake';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:cake-slice */
+    case CakeSlice = 'withicons-anime:cake-slice';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:calculator */
     case Calculator = 'withicons-anime:calculator';
@@ -535,8 +610,17 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:calendar-clock */
     case CalendarClock = 'withicons-anime:calendar-clock';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:calendar-cog */
+    case CalendarCog = 'withicons-anime:calendar-cog';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:calendar-dates */
+    case CalendarDates = 'withicons-anime:calendar-dates';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:calendar-days */
     case CalendarDays = 'withicons-anime:calendar-days';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:calendar-fold */
+    case CalendarFold = 'withicons-anime:calendar-fold';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:calendar-heart */
     case CalendarHeart = 'withicons-anime:calendar-heart';
@@ -565,6 +649,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:camera-off */
     case CameraOff = 'withicons-anime:camera-off';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:camera-plus */
+    case CameraPlus = 'withicons-anime:camera-plus';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:candy */
     case Candy = 'withicons-anime:candy';
 
@@ -586,6 +673,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:car-front */
     case CarFront = 'withicons-anime:car-front';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:caravan */
+    case Caravan = 'withicons-anime:caravan';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:carrot */
     case Carrot = 'withicons-anime:carrot';
 
@@ -601,8 +691,14 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:cash-register */
     case CashRegister = 'withicons-anime:cash-register';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:cassette-tape */
+    case CassetteTape = 'withicons-anime:cassette-tape';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:cast */
     case Cast = 'withicons-anime:cast';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:castle */
+    case Castle = 'withicons-anime:castle';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:cat */
     case Cat = 'withicons-anime:cat';
@@ -634,6 +730,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:chart-bar-increasing */
     case ChartBarIncreasing = 'withicons-anime:chart-bar-increasing';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:chart-bubble */
+    case ChartBubble = 'withicons-anime:chart-bubble';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:chart-candlestick */
     case ChartCandlestick = 'withicons-anime:chart-candlestick';
 
@@ -649,6 +748,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:chart-gantt */
     case ChartGantt = 'withicons-anime:chart-gantt';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:chart-histogram */
+    case ChartHistogram = 'withicons-anime:chart-histogram';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:chart-line */
     case ChartLine = 'withicons-anime:chart-line';
 
@@ -658,11 +760,20 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:chart-pie */
     case ChartPie = 'withicons-anime:chart-pie';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:chart-radar */
+    case ChartRadar = 'withicons-anime:chart-radar';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:chart-scatter */
     case ChartScatter = 'withicons-anime:chart-scatter';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:chart-spline */
     case ChartSpline = 'withicons-anime:chart-spline';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:chart-treemap */
+    case ChartTreemap = 'withicons-anime:chart-treemap';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:chart-waterfall */
+    case ChartWaterfall = 'withicons-anime:chart-waterfall';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:check */
     case Check = 'withicons-anime:check';
@@ -717,6 +828,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:chevrons-up-down */
     case ChevronsUpDown = 'withicons-anime:chevrons-up-down';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:chili */
+    case Chili = 'withicons-anime:chili';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:chinese-knot */
     case ChineseKnot = 'withicons-anime:chinese-knot';
@@ -823,6 +937,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:clock-check */
     case ClockCheck = 'withicons-anime:clock-check';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:clock-plus */
+    case ClockPlus = 'withicons-anime:clock-plus';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:close */
     case Close = 'withicons-anime:close';
 
@@ -853,8 +970,14 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:cloud-lightning */
     case CloudLightning = 'withicons-anime:cloud-lightning';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:cloud-lock */
+    case CloudLock = 'withicons-anime:cloud-lock';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:cloud-moon */
     case CloudMoon = 'withicons-anime:cloud-moon';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:cloud-moon-rain */
+    case CloudMoonRain = 'withicons-anime:cloud-moon-rain';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:cloud-off */
     case CloudOff = 'withicons-anime:cloud-off';
@@ -913,6 +1036,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:contact */
     case Contact = 'withicons-anime:contact';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:contact-round */
+    case ContactRound = 'withicons-anime:contact-round';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:contactless */
     case Contactless = 'withicons-anime:contactless';
 
@@ -934,6 +1060,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:copy-check */
     case CopyCheck = 'withicons-anime:copy-check';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:copy-plus */
+    case CopyPlus = 'withicons-anime:copy-plus';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:corner-down-left */
     case CornerDownLeft = 'withicons-anime:corner-down-left';
 
@@ -945,6 +1074,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:corner-up-right */
     case CornerUpRight = 'withicons-anime:corner-up-right';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:cow */
+    case Cow = 'withicons-anime:cow';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:cpu */
     case Cpu = 'withicons-anime:cpu';
@@ -969,6 +1101,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:crown */
     case Crown = 'withicons-anime:crown';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:crutch */
+    case Crutch = 'withicons-anime:crutch';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:crystal-ball */
     case CrystalBall = 'withicons-anime:crystal-ball';
@@ -1021,17 +1156,26 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:dollar-sign */
     case DollarSign = 'withicons-anime:dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:dolphin */
+    case Dolphin = 'withicons-anime:dolphin';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:donut */
     case Donut = 'withicons-anime:donut';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:door-closed */
     case DoorClosed = 'withicons-anime:door-closed';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:door-lock */
+    case DoorLock = 'withicons-anime:door-lock';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:door-open */
     case DoorOpen = 'withicons-anime:door-open';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:download */
     case Download = 'withicons-anime:download';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:drafting-compass */
+    case DraftingCompass = 'withicons-anime:drafting-compass';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:drag-handle */
     case DragHandle = 'withicons-anime:drag-handle';
@@ -1047,6 +1191,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:droplet */
     case Droplet = 'withicons-anime:droplet';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:droplet-off */
+    case DropletOff = 'withicons-anime:droplet-off';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:droplets */
     case Droplets = 'withicons-anime:droplets';
@@ -1068,6 +1215,12 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:egg */
     case Egg = 'withicons-anime:egg';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:egg-fried */
+    case EggFried = 'withicons-anime:egg-fried';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:elephant */
+    case Elephant = 'withicons-anime:elephant';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:eraser */
     case Eraser = 'withicons-anime:eraser';
@@ -1105,6 +1258,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:fence */
     case Fence = 'withicons-anime:fence';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:ferris-wheel */
+    case FerrisWheel = 'withicons-anime:ferris-wheel';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:file */
     case File = 'withicons-anime:file';
 
@@ -1113,6 +1269,12 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:file-audio */
     case FileAudio = 'withicons-anime:file-audio';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:file-badge */
+    case FileBadge = 'withicons-anime:file-badge';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:file-box */
+    case FileBox = 'withicons-anime:file-box';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:file-chart */
     case FileChart = 'withicons-anime:file-chart';
@@ -1135,6 +1297,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:file-down */
     case FileDown = 'withicons-anime:file-down';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:file-heart */
+    case FileHeart = 'withicons-anime:file-heart';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:file-image */
     case FileImage = 'withicons-anime:file-image';
 
@@ -1143,6 +1308,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:file-json */
     case FileJson = 'withicons-anime:file-json';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:file-key */
+    case FileKey = 'withicons-anime:file-key';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:file-lock */
     case FileLock = 'withicons-anime:file-lock';
@@ -1165,17 +1333,32 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:file-question */
     case FileQuestion = 'withicons-anime:file-question';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:file-scan */
+    case FileScan = 'withicons-anime:file-scan';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:file-search */
     case FileSearch = 'withicons-anime:file-search';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:file-signature */
+    case FileSignature = 'withicons-anime:file-signature';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:file-spreadsheet */
     case FileSpreadsheet = 'withicons-anime:file-spreadsheet';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:file-symlink */
+    case FileSymlink = 'withicons-anime:file-symlink';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:file-terminal */
+    case FileTerminal = 'withicons-anime:file-terminal';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:file-text */
     case FileText = 'withicons-anime:file-text';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:file-up */
     case FileUp = 'withicons-anime:file-up';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:file-user */
+    case FileUser = 'withicons-anime:file-user';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:file-video */
     case FileVideo = 'withicons-anime:file-video';
@@ -1201,6 +1384,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:fingerprint */
     case Fingerprint = 'withicons-anime:fingerprint';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:fire-extinguisher */
+    case FireExtinguisher = 'withicons-anime:fire-extinguisher';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:firecracker */
     case Firecracker = 'withicons-anime:firecracker';
 
@@ -1212,6 +1398,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:fish */
     case Fish = 'withicons-anime:fish';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:fishing-rod */
+    case FishingRod = 'withicons-anime:fishing-rod';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:flag */
     case Flag = 'withicons-anime:flag';
@@ -1231,20 +1420,53 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:flask-conical */
     case FlaskConical = 'withicons-anime:flask-conical';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:flask-round */
+    case FlaskRound = 'withicons-anime:flask-round';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:flip-horizontal */
     case FlipHorizontal = 'withicons-anime:flip-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:flower */
     case Flower = 'withicons-anime:flower';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:flower-2 */
+    case Flower_2 = 'withicons-anime:flower-2';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:folder */
     case Folder = 'withicons-anime:folder';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:folder-archive */
+    case FolderArchive = 'withicons-anime:folder-archive';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:folder-check */
     case FolderCheck = 'withicons-anime:folder-check';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:folder-closed */
+    case FolderClosed = 'withicons-anime:folder-closed';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:folder-code */
+    case FolderCode = 'withicons-anime:folder-code';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:folder-cog */
+    case FolderCog = 'withicons-anime:folder-cog';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:folder-down */
     case FolderDown = 'withicons-anime:folder-down';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:folder-git */
+    case FolderGit = 'withicons-anime:folder-git';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:folder-heart */
+    case FolderHeart = 'withicons-anime:folder-heart';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:folder-input */
+    case FolderInput = 'withicons-anime:folder-input';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:folder-kanban */
+    case FolderKanban = 'withicons-anime:folder-kanban';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:folder-key */
+    case FolderKey = 'withicons-anime:folder-key';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:folder-lock */
     case FolderLock = 'withicons-anime:folder-lock';
@@ -1255,11 +1477,20 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:folder-open */
     case FolderOpen = 'withicons-anime:folder-open';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:folder-output */
+    case FolderOutput = 'withicons-anime:folder-output';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:folder-pen */
+    case FolderPen = 'withicons-anime:folder-pen';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:folder-plus */
     case FolderPlus = 'withicons-anime:folder-plus';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:folder-search */
     case FolderSearch = 'withicons-anime:folder-search';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:folder-sync */
+    case FolderSync = 'withicons-anime:folder-sync';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:folder-tree */
     case FolderTree = 'withicons-anime:folder-tree';
@@ -1279,8 +1510,14 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:footprints */
     case Footprints = 'withicons-anime:footprints';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:forklift */
+    case Forklift = 'withicons-anime:forklift';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:forward */
     case Forward = 'withicons-anime:forward';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:french-fries */
+    case FrenchFries = 'withicons-anime:french-fries';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:frown */
     case Frown = 'withicons-anime:frown';
@@ -1320,6 +1557,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:git-branch-plus */
     case GitBranchPlus = 'withicons-anime:git-branch-plus';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:git-cherry-pick */
+    case GitCherryPick = 'withicons-anime:git-cherry-pick';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:git-commit */
     case GitCommit = 'withicons-anime:git-commit';
@@ -1372,6 +1612,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:grid-2x2 */
     case Grid_2x2 = 'withicons-anime:grid-2x2';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:grid-3x3 */
+    case Grid_3x3 = 'withicons-anime:grid-3x3';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:grip-horizontal */
     case GripHorizontal = 'withicons-anime:grip-horizontal';
 
@@ -1380,6 +1623,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:gulal */
     case Gulal = 'withicons-anime:gulal';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:ham */
+    case Ham = 'withicons-anime:ham';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:hammer */
     case Hammer = 'withicons-anime:hammer';
@@ -1390,8 +1636,20 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:hand-coins */
     case HandCoins = 'withicons-anime:hand-coins';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:hand-grab */
+    case HandGrab = 'withicons-anime:hand-grab';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:hand-heart */
     case HandHeart = 'withicons-anime:hand-heart';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:hand-helping */
+    case HandHelping = 'withicons-anime:hand-helping';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:hand-metal */
+    case HandMetal = 'withicons-anime:hand-metal';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:hand-sanitizer */
+    case HandSanitizer = 'withicons-anime:hand-sanitizer';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:handshake */
     case Handshake = 'withicons-anime:handshake';
@@ -1419,6 +1677,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:heading-3 */
     case Heading_3 = 'withicons-anime:heading-3';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:heading-4 */
+    case Heading_4 = 'withicons-anime:heading-4';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:headphones */
     case Headphones = 'withicons-anime:headphones';
@@ -1471,6 +1732,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:history */
     case History = 'withicons-anime:history';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:hockey */
+    case Hockey = 'withicons-anime:hockey';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:holi-splash */
     case HoliSplash = 'withicons-anime:holi-splash';
 
@@ -1483,8 +1747,14 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:hospital */
     case Hospital = 'withicons-anime:hospital';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:hospital-bed */
+    case HospitalBed = 'withicons-anime:hospital-bed';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:hot-cocoa */
     case HotCocoa = 'withicons-anime:hot-cocoa';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:hot-dog */
+    case HotDog = 'withicons-anime:hot-dog';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:hotel */
     case Hotel = 'withicons-anime:hotel';
@@ -1501,20 +1771,35 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:ice-cream */
     case IceCream = 'withicons-anime:ice-cream';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:ice-cream-bowl */
+    case IceCreamBowl = 'withicons-anime:ice-cream-bowl';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:id-card */
     case IdCard = 'withicons-anime:id-card';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:image */
     case Image = 'withicons-anime:image';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:image-down */
+    case ImageDown = 'withicons-anime:image-down';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:image-minus */
+    case ImageMinus = 'withicons-anime:image-minus';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:image-off */
     case ImageOff = 'withicons-anime:image-off';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:image-play */
+    case ImagePlay = 'withicons-anime:image-play';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:image-plus */
     case ImagePlus = 'withicons-anime:image-plus';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:image-sparkles */
     case ImageSparkles = 'withicons-anime:image-sparkles';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:image-up */
+    case ImageUp = 'withicons-anime:image-up';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:images */
     case Images = 'withicons-anime:images';
@@ -1537,6 +1822,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:info-circle */
     case InfoCircle = 'withicons-anime:info-circle';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:iron */
+    case Iron = 'withicons-anime:iron';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:italic */
     case Italic = 'withicons-anime:italic';
 
@@ -1558,14 +1846,23 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:kanban */
     case Kanban = 'withicons-anime:kanban';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:kayak */
+    case Kayak = 'withicons-anime:kayak';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:key */
     case Key = 'withicons-anime:key';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:key-round */
     case KeyRound = 'withicons-anime:key-round';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:key-square */
+    case KeySquare = 'withicons-anime:key-square';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:keyboard */
     case Keyboard = 'withicons-anime:keyboard';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:keyboard-off */
+    case KeyboardOff = 'withicons-anime:keyboard-off';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:kite */
     case Kite = 'withicons-anime:kite';
@@ -1573,11 +1870,20 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:laddoo */
     case Laddoo = 'withicons-anime:laddoo';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:ladybug */
+    case Ladybug = 'withicons-anime:ladybug';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:lamp */
     case Lamp = 'withicons-anime:lamp';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:lamp-ceiling */
+    case LampCeiling = 'withicons-anime:lamp-ceiling';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:lamp-desk */
     case LampDesk = 'withicons-anime:lamp-desk';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:lamp-floor */
+    case LampFloor = 'withicons-anime:lamp-floor';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:landmark */
     case Landmark = 'withicons-anime:landmark';
@@ -1606,11 +1912,17 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:layout-list */
     case LayoutList = 'withicons-anime:layout-list';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:layout-panel-left */
+    case LayoutPanelLeft = 'withicons-anime:layout-panel-left';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:layout-template */
     case LayoutTemplate = 'withicons-anime:layout-template';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:leaf */
     case Leaf = 'withicons-anime:leaf';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:leafy-green */
+    case LeafyGreen = 'withicons-anime:leafy-green';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:library */
     case Library = 'withicons-anime:library';
@@ -1623,6 +1935,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:lightbulb-off */
     case LightbulbOff = 'withicons-anime:lightbulb-off';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:lighthouse */
+    case Lighthouse = 'withicons-anime:lighthouse';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:link */
     case Link = 'withicons-anime:link';
@@ -1639,6 +1954,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:list-checks */
     case ListChecks = 'withicons-anime:list-checks';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:list-collapse */
+    case ListCollapse = 'withicons-anime:list-collapse';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:list-filter */
     case ListFilter = 'withicons-anime:list-filter';
 
@@ -1654,11 +1972,17 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:list-plus */
     case ListPlus = 'withicons-anime:list-plus';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:list-start */
+    case ListStart = 'withicons-anime:list-start';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:list-todo */
     case ListTodo = 'withicons-anime:list-todo';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:list-tree */
     case ListTree = 'withicons-anime:list-tree';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:list-video */
+    case ListVideo = 'withicons-anime:list-video';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:list-x */
     case ListX = 'withicons-anime:list-x';
@@ -1668,6 +1992,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:loader-circle */
     case LoaderCircle = 'withicons-anime:loader-circle';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:loader-pinwheel */
+    case LoaderPinwheel = 'withicons-anime:loader-pinwheel';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:locate-fixed */
     case LocateFixed = 'withicons-anime:locate-fixed';
@@ -1711,6 +2038,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:lunar-drum */
     case LunarDrum = 'withicons-anime:lunar-drum';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:lungs */
+    case Lungs = 'withicons-anime:lungs';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:magnet */
     case Magnet = 'withicons-anime:magnet';
 
@@ -1750,11 +2080,17 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:map-pin-check */
     case MapPinCheck = 'withicons-anime:map-pin-check';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:map-pin-house */
+    case MapPinHouse = 'withicons-anime:map-pin-house';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:map-pin-off */
     case MapPinOff = 'withicons-anime:map-pin-off';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:map-pin-plus */
     case MapPinPlus = 'withicons-anime:map-pin-plus';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:map-pinned */
+    case MapPinned = 'withicons-anime:map-pinned';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:marigold */
     case Marigold = 'withicons-anime:marigold';
@@ -1774,6 +2110,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:megaphone */
     case Megaphone = 'withicons-anime:megaphone';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:megaphone-off */
+    case MegaphoneOff = 'withicons-anime:megaphone-off';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:meh */
     case Meh = 'withicons-anime:meh';
 
@@ -1792,11 +2131,23 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:message-circle-more */
     case MessageCircleMore = 'withicons-anime:message-circle-more';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:message-circle-off */
+    case MessageCircleOff = 'withicons-anime:message-circle-off';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:message-circle-plus */
     case MessageCirclePlus = 'withicons-anime:message-circle-plus';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:message-circle-question */
     case MessageCircleQuestion = 'withicons-anime:message-circle-question';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:message-circle-reply */
+    case MessageCircleReply = 'withicons-anime:message-circle-reply';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:message-circle-warning */
+    case MessageCircleWarning = 'withicons-anime:message-circle-warning';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:message-circle-x */
+    case MessageCircleX = 'withicons-anime:message-circle-x';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:message-square */
     case MessageSquare = 'withicons-anime:message-square';
@@ -1807,8 +2158,17 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:message-square-dot */
     case MessageSquareDot = 'withicons-anime:message-square-dot';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:message-square-heart */
+    case MessageSquareHeart = 'withicons-anime:message-square-heart';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:message-square-more */
+    case MessageSquareMore = 'withicons-anime:message-square-more';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:message-square-plus */
     case MessageSquarePlus = 'withicons-anime:message-square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:message-square-quote */
+    case MessageSquareQuote = 'withicons-anime:message-square-quote';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:message-square-text */
     case MessageSquareText = 'withicons-anime:message-square-text';
@@ -1821,6 +2181,12 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:messages */
     case Messages = 'withicons-anime:messages';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:messages-square */
+    case MessagesSquare = 'withicons-anime:messages-square';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:mic-2 */
+    case Mic_2 = 'withicons-anime:mic-2';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:mic-vocal */
     case MicVocal = 'withicons-anime:mic-vocal';
@@ -1861,11 +2227,20 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:monitor */
     case Monitor = 'withicons-anime:monitor';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:monitor-check */
+    case MonitorCheck = 'withicons-anime:monitor-check';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:monitor-off */
     case MonitorOff = 'withicons-anime:monitor-off';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:monitor-play */
+    case MonitorPlay = 'withicons-anime:monitor-play';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:monitor-smartphone */
     case MonitorSmartphone = 'withicons-anime:monitor-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:monitor-speaker */
+    case MonitorSpeaker = 'withicons-anime:monitor-speaker';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:moon */
     case Moon = 'withicons-anime:moon';
@@ -1900,6 +2275,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:move */
     case Move = 'withicons-anime:move';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:move-diagonal */
+    case MoveDiagonal = 'withicons-anime:move-diagonal';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:mushroom */
     case Mushroom = 'withicons-anime:mushroom';
 
@@ -1908,6 +2286,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:music-note */
     case MusicNote = 'withicons-anime:music-note';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:music-off */
+    case MusicOff = 'withicons-anime:music-off';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:navigation */
     case Navigation = 'withicons-anime:navigation';
@@ -1942,6 +2323,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:octagon-x */
     case OctagonX = 'withicons-anime:octagon-x';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:octopus */
+    case Octopus = 'withicons-anime:octopus';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:oven */
     case Oven = 'withicons-anime:oven';
 
@@ -1956,6 +2340,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:package-plus */
     case PackagePlus = 'withicons-anime:package-plus';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:package-search */
+    case PackageSearch = 'withicons-anime:package-search';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:package-x */
     case PackageX = 'withicons-anime:package-x';
@@ -1983,6 +2370,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:panel-bottom */
     case PanelBottom = 'withicons-anime:panel-bottom';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:panel-left */
+    case PanelLeft = 'withicons-anime:panel-left';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:panel-left-close */
     case PanelLeftClose = 'withicons-anime:panel-left-close';
@@ -2026,8 +2416,14 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:paw-print */
     case PawPrint = 'withicons-anime:paw-print';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:peach */
+    case Peach = 'withicons-anime:peach';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:peacock-feather */
     case PeacockFeather = 'withicons-anime:peacock-feather';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:pear */
+    case Pear = 'withicons-anime:pear';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:pen-line */
     case PenLine = 'withicons-anime:pen-line';
@@ -2038,11 +2434,20 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:pencil */
     case Pencil = 'withicons-anime:pencil';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:pencil-off */
+    case PencilOff = 'withicons-anime:pencil-off';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:pencil-ruler */
     case PencilRuler = 'withicons-anime:pencil-ruler';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:percent */
     case Percent = 'withicons-anime:percent';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:person-cycling */
+    case PersonCycling = 'withicons-anime:person-cycling';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:person-dancing */
+    case PersonDancing = 'withicons-anime:person-dancing';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:person-running */
     case PersonRunning = 'withicons-anime:person-running';
@@ -2052,6 +2457,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:person-swimming */
     case PersonSwimming = 'withicons-anime:person-swimming';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:person-walking */
+    case PersonWalking = 'withicons-anime:person-walking';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:phone */
     case Phone = 'withicons-anime:phone';
@@ -2073,6 +2481,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:phone-outgoing */
     case PhoneOutgoing = 'withicons-anime:phone-outgoing';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:phone-plus */
+    case PhonePlus = 'withicons-anime:phone-plus';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:piano */
     case Piano = 'withicons-anime:piano';
@@ -2104,6 +2515,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:pin-off */
     case PinOff = 'withicons-anime:pin-off';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:pinata */
+    case Pinata = 'withicons-anime:pinata';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:pipette */
     case Pipette = 'withicons-anime:pipette';
 
@@ -2134,6 +2548,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:plum-blossom */
     case PlumBlossom = 'withicons-anime:plum-blossom';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:plumbob */
+    case Plumbob = 'withicons-anime:plumbob';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:plus */
     case Plus = 'withicons-anime:plus';
 
@@ -2149,6 +2566,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:popcorn */
     case Popcorn = 'withicons-anime:popcorn';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:postcard */
+    case Postcard = 'withicons-anime:postcard';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:potted-plant */
     case PottedPlant = 'withicons-anime:potted-plant';
 
@@ -2161,8 +2581,14 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:presentation */
     case Presentation = 'withicons-anime:presentation';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:pretzel */
+    case Pretzel = 'withicons-anime:pretzel';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:printer */
     case Printer = 'withicons-anime:printer';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:printer-check */
+    case PrinterCheck = 'withicons-anime:printer-check';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:projector */
     case Projector = 'withicons-anime:projector';
@@ -2200,6 +2626,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:rangoli-pattern */
     case RangoliPattern = 'withicons-anime:rangoli-pattern';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:rat */
+    case Rat = 'withicons-anime:rat';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:receipt */
     case Receipt = 'withicons-anime:receipt';
 
@@ -2220,6 +2649,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:redo */
     case Redo = 'withicons-anime:redo';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:redo-2 */
+    case Redo_2 = 'withicons-anime:redo-2';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:refresh */
     case Refresh = 'withicons-anime:refresh';
@@ -2263,6 +2695,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:rocket */
     case Rocket = 'withicons-anime:rocket';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:roller-coaster */
+    case RollerCoaster = 'withicons-anime:roller-coaster';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:rolling-pin */
     case RollingPin = 'withicons-anime:rolling-pin';
 
@@ -2271,6 +2706,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:rose-bouquet */
     case RoseBouquet = 'withicons-anime:rose-bouquet';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:rotate-3d */
+    case Rotate_3d = 'withicons-anime:rotate-3d';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:rotate-ccw */
     case RotateCcw = 'withicons-anime:rotate-ccw';
@@ -2289,6 +2727,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:rss */
     case Rss = 'withicons-anime:rss';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:rugby */
+    case Rugby = 'withicons-anime:rugby';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:ruler */
     case Ruler = 'withicons-anime:ruler';
@@ -2332,6 +2773,12 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:scan-face */
     case ScanFace = 'withicons-anime:scan-face';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:scan-line */
+    case ScanLine = 'withicons-anime:scan-line';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:scan-qr-code */
+    case ScanQrCode = 'withicons-anime:scan-qr-code';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:scan-search */
     case ScanSearch = 'withicons-anime:scan-search';
 
@@ -2346,6 +2793,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:screen-share */
     case ScreenShare = 'withicons-anime:screen-share';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:screen-share-off */
+    case ScreenShareOff = 'withicons-anime:screen-share-off';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:screwdriver */
     case Screwdriver = 'withicons-anime:screwdriver';
@@ -2368,11 +2818,17 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:send-horizontal */
     case SendHorizontal = 'withicons-anime:send-horizontal';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:send-to-back */
+    case SendToBack = 'withicons-anime:send-to-back';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:server */
     case Server = 'withicons-anime:server';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:server-cog */
     case ServerCog = 'withicons-anime:server-cog';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:server-crash */
+    case ServerCrash = 'withicons-anime:server-crash';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:server-off */
     case ServerOff = 'withicons-anime:server-off';
@@ -2401,8 +2857,14 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:shield-alert */
     case ShieldAlert = 'withicons-anime:shield-alert';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:shield-ban */
+    case ShieldBan = 'withicons-anime:shield-ban';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:shield-check */
     case ShieldCheck = 'withicons-anime:shield-check';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:shield-ellipsis */
+    case ShieldEllipsis = 'withicons-anime:shield-ellipsis';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:shield-half */
     case ShieldHalf = 'withicons-anime:shield-half';
@@ -2428,6 +2890,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:shirt */
     case Shirt = 'withicons-anime:shirt';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:shoe */
+    case Shoe = 'withicons-anime:shoe';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:shopping-bag */
     case ShoppingBag = 'withicons-anime:shopping-bag';
 
@@ -2440,11 +2905,17 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:shopping-cart-plus */
     case ShoppingCartPlus = 'withicons-anime:shopping-cart-plus';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:shopping-cart-x */
+    case ShoppingCartX = 'withicons-anime:shopping-cart-x';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:shovel */
     case Shovel = 'withicons-anime:shovel';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:shower-head */
     case ShowerHead = 'withicons-anime:shower-head';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:shrimp */
+    case Shrimp = 'withicons-anime:shrimp';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:shuffle */
     case Shuffle = 'withicons-anime:shuffle';
@@ -2458,14 +2929,26 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:signal */
     case Signal = 'withicons-anime:signal';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:signal-high */
+    case SignalHigh = 'withicons-anime:signal-high';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:signal-zero */
+    case SignalZero = 'withicons-anime:signal-zero';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:signature */
     case Signature = 'withicons-anime:signature';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:signpost */
     case Signpost = 'withicons-anime:signpost';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:sim-card */
+    case SimCard = 'withicons-anime:sim-card';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:siren */
     case Siren = 'withicons-anime:siren';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:skateboard */
+    case Skateboard = 'withicons-anime:skateboard';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:skip-back */
     case SkipBack = 'withicons-anime:skip-back';
@@ -2485,11 +2968,17 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:sliders */
     case Sliders = 'withicons-anime:sliders';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:sliders-horizontal */
+    case SlidersHorizontal = 'withicons-anime:sliders-horizontal';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:smartphone */
     case Smartphone = 'withicons-anime:smartphone';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:smartphone-charging */
     case SmartphoneCharging = 'withicons-anime:smartphone-charging';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:smartphone-lock */
+    case SmartphoneLock = 'withicons-anime:smartphone-lock';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:smartphone-message */
     case SmartphoneMessage = 'withicons-anime:smartphone-message';
@@ -2500,8 +2989,17 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:smile-plus */
     case SmilePlus = 'withicons-anime:smile-plus';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:snail */
+    case Snail = 'withicons-anime:snail';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:snake */
+    case Snake = 'withicons-anime:snake';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:snow-globe */
     case SnowGlobe = 'withicons-anime:snow-globe';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:snowboard */
+    case Snowboard = 'withicons-anime:snowboard';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:snowflake */
     case Snowflake = 'withicons-anime:snowflake';
@@ -2542,6 +3040,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:split */
     case Split = 'withicons-anime:split';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:spray-can */
+    case SprayCan = 'withicons-anime:spray-can';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:sprout */
     case Sprout = 'withicons-anime:sprout';
 
@@ -2563,14 +3064,23 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:square-minus */
     case SquareMinus = 'withicons-anime:square-minus';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:square-play */
+    case SquarePlay = 'withicons-anime:square-play';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:square-plus */
     case SquarePlus = 'withicons-anime:square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:square-split-horizontal */
+    case SquareSplitHorizontal = 'withicons-anime:square-split-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:square-terminal */
     case SquareTerminal = 'withicons-anime:square-terminal';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:square-x */
     case SquareX = 'withicons-anime:square-x';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:squirrel */
+    case Squirrel = 'withicons-anime:squirrel';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:stamp */
     case Stamp = 'withicons-anime:stamp';
@@ -2617,6 +3127,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:sun-moon */
     case SunMoon = 'withicons-anime:sun-moon';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:sun-snow */
+    case SunSnow = 'withicons-anime:sun-snow';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:sunrise */
     case Sunrise = 'withicons-anime:sunrise';
 
@@ -2625,6 +3138,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:superscript */
     case Superscript = 'withicons-anime:superscript';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:surfboard */
+    case Surfboard = 'withicons-anime:surfboard';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:surprised */
     case Surprised = 'withicons-anime:surprised';
@@ -2649,6 +3165,12 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:tablet */
     case Tablet = 'withicons-anime:tablet';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:tablet-smartphone */
+    case TabletSmartphone = 'withicons-anime:tablet-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:taco */
+    case Taco = 'withicons-anime:taco';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:tag */
     case Tag = 'withicons-anime:tag';
@@ -2686,6 +3208,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:text-cursor-input */
     case TextCursorInput = 'withicons-anime:text-cursor-input';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:text-quote */
+    case TextQuote = 'withicons-anime:text-quote';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:text-search */
     case TextSearch = 'withicons-anime:text-search';
 
@@ -2713,8 +3238,14 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:ticket */
     case Ticket = 'withicons-anime:ticket';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:ticket-check */
+    case TicketCheck = 'withicons-anime:ticket-check';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:ticket-percent */
     case TicketPercent = 'withicons-anime:ticket-percent';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:tickets-plane */
+    case TicketsPlane = 'withicons-anime:tickets-plane';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:timer */
     case Timer = 'withicons-anime:timer';
@@ -2725,8 +3256,14 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:timer-reset */
     case TimerReset = 'withicons-anime:timer-reset';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:toaster */
+    case Toaster = 'withicons-anime:toaster';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:toggle */
     case Toggle = 'withicons-anime:toggle';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:toggle-right */
+    case ToggleRight = 'withicons-anime:toggle-right';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:toilet */
     case Toilet = 'withicons-anime:toilet';
@@ -2749,6 +3286,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:tornado */
     case Tornado = 'withicons-anime:tornado';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:tractor */
+    case Tractor = 'withicons-anime:tractor';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:traffic-cone */
     case TrafficCone = 'withicons-anime:traffic-cone';
 
@@ -2758,11 +3298,17 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:train */
     case Train = 'withicons-anime:train';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:tram-front */
+    case TramFront = 'withicons-anime:tram-front';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:trash */
     case Trash = 'withicons-anime:trash';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:trash-2 */
     case Trash_2 = 'withicons-anime:trash-2';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:trash-x */
+    case TrashX = 'withicons-anime:trash-x';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:tree-deciduous */
     case TreeDeciduous = 'withicons-anime:tree-deciduous';
@@ -2779,6 +3325,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:trending-up */
     case TrendingUp = 'withicons-anime:trending-up';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:trending-up-down */
+    case TrendingUpDown = 'withicons-anime:trending-up-down';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:triangle */
     case Triangle = 'withicons-anime:triangle';
 
@@ -2788,11 +3337,17 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:truck */
     case Truck = 'withicons-anime:truck';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:trumpet */
+    case Trumpet = 'withicons-anime:trumpet';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:turtle */
     case Turtle = 'withicons-anime:turtle';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:tv */
     case Tv = 'withicons-anime:tv';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:tv-minimal */
+    case TvMinimal = 'withicons-anime:tv-minimal';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:type */
     case Type = 'withicons-anime:type';
@@ -2800,11 +3355,17 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:umbrella */
     case Umbrella = 'withicons-anime:umbrella';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:umbrella-off */
+    case UmbrellaOff = 'withicons-anime:umbrella-off';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:underline */
     case Underline = 'withicons-anime:underline';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:undo */
     case Undo = 'withicons-anime:undo';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:undo-2 */
+    case Undo_2 = 'withicons-anime:undo-2';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:ungroup */
     case Ungroup = 'withicons-anime:ungroup';
@@ -2842,6 +3403,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:user-heart */
     case UserHeart = 'withicons-anime:user-heart';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:user-key */
+    case UserKey = 'withicons-anime:user-key';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:user-lock */
     case UserLock = 'withicons-anime:user-lock';
 
@@ -2856,6 +3420,12 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:user-round */
     case UserRound = 'withicons-anime:user-round';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:user-round-check */
+    case UserRoundCheck = 'withicons-anime:user-round-check';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:user-round-plus */
+    case UserRoundPlus = 'withicons-anime:user-round-plus';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:user-search */
     case UserSearch = 'withicons-anime:user-search';
@@ -2875,11 +3445,17 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:users-round */
     case UsersRound = 'withicons-anime:users-round';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:users-x */
+    case UsersX = 'withicons-anime:users-x';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:utensils */
     case Utensils = 'withicons-anime:utensils';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:utensils-crossed */
     case UtensilsCrossed = 'withicons-anime:utensils-crossed';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:vacuum */
+    case Vacuum = 'withicons-anime:vacuum';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:variable */
     case Variable = 'withicons-anime:variable';
@@ -2899,11 +3475,17 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:video-plus */
     case VideoPlus = 'withicons-anime:video-plus';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:violin */
+    case Violin = 'withicons-anime:violin';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:virus */
     case Virus = 'withicons-anime:virus';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:voicemail */
     case Voicemail = 'withicons-anime:voicemail';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:volcano */
+    case Volcano = 'withicons-anime:volcano';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:volleyball */
     case Volleyball = 'withicons-anime:volleyball';
@@ -2920,11 +3502,17 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:vr-headset */
     case VrHeadset = 'withicons-anime:vr-headset';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:walkie-talkie */
+    case WalkieTalkie = 'withicons-anime:walkie-talkie';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:wallet */
     case Wallet = 'withicons-anime:wallet';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:wallet-cards */
     case WalletCards = 'withicons-anime:wallet-cards';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:wallet-minimal */
+    case WalletMinimal = 'withicons-anime:wallet-minimal';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:wand */
     case Wand = 'withicons-anime:wand';
@@ -2944,6 +3532,9 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:water-balloon */
     case WaterBalloon = 'withicons-anime:water-balloon';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:watermelon */
+    case Watermelon = 'withicons-anime:watermelon';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:waves */
     case Waves = 'withicons-anime:waves';
 
@@ -2956,8 +3547,14 @@ enum WithiconsAnime: string
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:weight */
     case Weight = 'withicons-anime:weight';
 
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:whale */
+    case Whale = 'withicons-anime:whale';
+
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:wheat */
     case Wheat = 'withicons-anime:wheat';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:whistle */
+    case Whistle = 'withicons-anime:whistle';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:wifi */
     case Wifi = 'withicons-anime:wifi';
@@ -2982,6 +3579,9 @@ enum WithiconsAnime: string
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:workflow */
     case Workflow = 'withicons-anime:workflow';
+
+    /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:worm */
+    case Worm = 'withicons-anime:worm';
 
     /** @see https://icones.js.org/collection/withicons-anime?icon=withicons-anime:worried */
     case Worried = 'withicons-anime:worried';
